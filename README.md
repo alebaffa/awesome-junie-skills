@@ -121,6 +121,7 @@ Junie Skills are customizable workflows that teach Junie how to perform specific
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
+- [Consensus Search](./consensus-search/) - Cross-engine web search consensus verification via the free-search extension's keyless MCP tools (search/fetch/probe). *By [@terry2010](https://github.com/terry2010)*
 
 ### Document Processing
 
